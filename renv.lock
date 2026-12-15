@@ -795,7 +795,7 @@
     "deposits": {
       "Package": "deposits",
       "Version": "0.2.1.068",
-      "Source": "GitHub",
+      "Source": "Repository",
       "Title": "A universal client for depositing and accessing research data anywhere",
       "Authors@R": "person(\"Mark\", \"Padgham\", , \"mark.padgham@email.com\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0003-2172-5265\"))",
       "Description": "A universal client for depositing and accessing research data anywhere. Currently supported services are zenodo and figshare.",
@@ -828,13 +828,14 @@
       "Encoding": "UTF-8",
       "Roxygen": "list(markdown = TRUE)",
       "RoxygenNote": "7.3.2",
+      "Config/pak/sysreqs": "cmake make libuv1-dev libxml2-dev libssl-dev libnode-dev",
+      "Repository": "https://ropensci.r-universe.dev",
+      "NeedsCompilation": "no",
       "Author": "Mark Padgham [aut, cre] (ORCID: <https://orcid.org/0000-0003-2172-5265>)",
       "Maintainer": "Mark Padgham <mark.padgham@email.com>",
-      "RemoteType": "github",
-      "RemoteHost": "api.github.com",
-      "RemoteUsername": "ropenscilabs",
-      "RemoteRepo": "deposits",
-      "RemoteRef": "main",
+      "RemoteType": "repository",
+      "RemoteUrl": "https://github.com/ropenscilabs/deposits",
+      "RemoteRef": "HEAD",
       "RemoteSha": "b382f06753124b075c8c462a9ec4a3083a830c50"
     },
     "digest": {
