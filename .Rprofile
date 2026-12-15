@@ -7,8 +7,9 @@ if (file.exists(".env")) {
 ## Set repos options ----
 options(
   repos = c(
-    CRAN = "https://cloud.r-project.org",
-    IHTM = "https://oxfordihtm.r-universe.dev"
+    IHTM = "https://oxfordihtm.r-universe.dev",
+    ropenscilabs = "https://ropenscilabs.r-universe.dev",
+    CRAN = "https://cloud.r-project.org"
   )
 )
 
